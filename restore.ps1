@@ -13,4 +13,4 @@ foreach ($k in $map.Keys) {
     Copy-Item -LiteralPath $_.FullName $dst -Force
   }
 }
-'Done. Add desktop\mcp-servers.json by hand: Claude desktop > Settings > Developer > Edit Config.'
+'  Claude, agents and opencode settings restored.'
