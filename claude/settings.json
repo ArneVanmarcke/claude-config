@@ -1,0 +1,9 @@
+{
+  "model": "sonnet",
+  "effortLevel": "medium",
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "agentPushNotifEnabled": false,
+  "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": 1,
+  "enableWorkflows": true
+}

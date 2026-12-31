@@ -1,0 +1,35 @@
+﻿{
+    "mcpServers":  {
+                       "garmin":  {
+                                      "command":  "uv",
+                                      "args":  [
+                                                   "run",
+                                                   "--directory",
+                                                   "D:/projects/garmin",
+                                                   "--no-dev",
+                                                   "garmin-mcp"
+                                               ],
+                                      "env":  {
+                                                  "GARMIN_ALLOW_WRITES":  "false"
+                                              }
+                                  },
+                       "quantum-edge":  {
+                                            "command":  "uv",
+                                            "args":  [
+                                                         "--directory",
+                                                         "D:\\python\\FinSim",
+                                                         "run",
+                                                         "python",
+                                                         "-m",
+                                                         "mcp_server.server"
+                                                     ]
+                                        },
+                       "windows":  {
+                                       "command":  "uvx",
+                                       "args":  [
+                                                    "windows-mcp",
+                                                    "serve"
+                                                ]
+                                   }
+                   }
+}
