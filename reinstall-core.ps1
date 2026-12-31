@@ -33,13 +33,13 @@ if (-not $OrcaOnly) {
           'astral-sh.uv','Notepad++.Notepad++','Bambulab.Bambustudio','Autodesk.Fusion','Valve.Steam','EpicGames.EpicGamesLauncher'
   foreach ($a in $apps) { winget install --id $a --exact --source winget }
 
-  # Python: the install manager gives the "py" command, which then downloads Python itself
+  # Python: the install manager gives the "py" command, which then downloads the latest stable Python
   winget install --id Python.PythonInstallManager --exact --source winget
   $py = "$env:LOCALAPPDATA\Microsoft\WindowsApps\py.exe"
   if (Test-Path -LiteralPath $py) {
-    & $py install 3.14
-    if ($LASTEXITCODE) { Write-Warning 'Python 3.14 did not install. Open a new PowerShell window and run: py install 3.14' }
-  } else { Write-Warning 'Open a new PowerShell window and run: py install 3.14' }
+    & $py install default
+    if ($LASTEXITCODE) { Write-Warning 'Python did not install. Open a new PowerShell window and run: py install default' }
+  } else { Write-Warning 'Open a new PowerShell window and run: py install default' }
 }
 
 Write-Host "`nOrca"
