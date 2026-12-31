@@ -13,17 +13,6 @@
                                                   "GARMIN_ALLOW_WRITES":  "false"
                                               }
                                   },
-                       "quantum-edge":  {
-                                            "command":  "uv",
-                                            "args":  [
-                                                         "--directory",
-                                                         "D:\\python\\FinSim",
-                                                         "run",
-                                                         "python",
-                                                         "-m",
-                                                         "mcp_server.server"
-                                                     ]
-                                        },
                        "windows":  {
                                        "command":  "uvx",
                                        "args":  [
